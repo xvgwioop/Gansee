@@ -129,7 +129,7 @@
       const username = document.getElementById('username').value.trim();
       const password = document.getElementById('password').value.trim();
 
-      if (username.toLowerCase() === 'อะไรวะ' && password === 'อะไรวะHUH ') {
+      if (username.toLowerCase() === 'Kuy' && password === 'Kuykuku') {
         document.getElementById('loginForm').classList.add('hidden');
         document.getElementById('imageBox').classList.remove('hidden');
         document.getElementById('pageBody').style.backgroundImage =
